@@ -1,0 +1,313 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0a1618;
+    background-image: url(../images/bg-main.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    backdrop-filter: blur(30px);
+    font-family: "Inter", sans-serif;
+    overflow: hidden; /* Чтобы убрать скролл */
+}
+
+h2 {
+    text-align: center;
+    margin: 5px;
+    color: azure;
+}
+
+.container {
+    width: 680px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../images/bg-main.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 50% 50%;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+
+
+.time-namaz {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    max-width: 320px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.namaz-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(0, 94, 84, 0.8);
+    padding-left: 20px; 
+    border-radius: 8px;
+    color: azure;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+
+.namaz-row .label {
+    flex: 1;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 300;
+}
+
+.label p{
+    font-size: 15px;
+    margin: 0;
+    padding: 0;
+    color: rgb(202, 207, 178);
+    text-transform: lowercase;
+}
+
+.divider {
+    width: 1px;
+    height: 86px;
+    background-color: rgba(255, 255, 255, 0.3);
+    margin: 0 10px;
+}
+
+.namaz-row .value {
+    flex: 1;
+    text-align: center;
+    font-size: 55px;
+    font-weight: 300;
+}
+
+
+
+.namaz-row.active {
+    position: relative;
+    background-color: rgb(255 225 69 / 55%);
+}
+
+/* Стрелка вне текста */
+.namaz-row.active::before {
+    content: '';
+    position: absolute;
+    left: -4px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 32px;
+    height: 32px;
+    background-image: url('../images/caret-right-solid-full.svg');
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+
+
+.city, .time, .date, .masjid {
+    width: 40%;
+    margin: 4px;
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.time {
+    margin-top: 20px;
+    width: 87px;
+}
+
+.date {
+     
+}
+
+.masjid {
+    width: 70%;
+    color: aliceblue;
+    text-align: center;
+}
+
+/* Мобильная адаптация */
+@media (max-width: 540px) {
+    .container {
+        width: 100%;
+        height: 100%;
+    }
+
+    .date {
+        width: 60%;
+    }
+
+    .divider {
+        height: 60px;
+    }
+
+    .namaz-row .value {
+        font-size: 50px;
+    }
+
+    .namaz-row {
+        font-size: 20px;
+        
+    }
+}
+
+@media (max-width: 380px) {
+    
+    .namaz-row .value {
+       font-size: 40px;
+        
+    }
+
+    
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* html, body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0a1618;
+    background-image: url(bg-main.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    backdrop-filter: blur(30px);
+    font-family: "Inter", sans-serif;
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+     
+}
+
+h2 {
+    text-align: center;
+    margin: 5px;
+    color: azure;
+}
+.container {
+    width: 680px;
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    background-image: url(1bg-main.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:  50%  50%;
+    box-sizing: border-box;
+}
+.time-namaz {
+    
+display: flex;
+flex-direction: column;
+gap: 12px;
+width: 100%;
+max-width: 360px;
+margin: 20px auto;
+padding: 20px;
+border-radius: 10px;
+background: rgba(0, 0, 0, 0.55);
+ 
+}
+
+.namaz-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(0, 94, 84, 0.8);
+    padding: 12px 20px;
+    border-radius: 8px;
+    color: azure;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.namaz-row .label {
+    flex: 1;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 300;
+}
+
+.divider {
+    width: 1px;
+    height: 86px;
+    background-color: rgba(255, 255, 255, 0.3);
+    margin: 0 10px;
+}
+
+.namaz-row .value {
+    flex: 1;
+    text-align:  center;
+    font-size: 60px;
+    font-weight: 300;
+     
+     
+}
+
+.date {
+   
+    background-color: aliceblue;
+}
+.city, .time, .date, .masjid {
+    width: 40%;
+    margin: 4px;
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.55);
+}
+.time {
+    margin-top: 20px;
+    width: 87px;
+}
+.masjid {
+     width: 70%;
+     color: aliceblue;
+     text-align: center;
+}
+
+@media (max-width:540px) {
+    .container {
+        min-width: 100%;
+    }
+    .date {
+        width: 60%;
+    }
+    .divider {
+        height: 60px;
+    }
+    .value {
+        font-size: 40px;
+    }
+    .namaz-row {
+        font-size: 20px;
+    }
+}  */
